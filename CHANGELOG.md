@@ -5,7 +5,7 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [3.1.0] - 2026-12-08
 
 ### Fixed
 - Cache keys on non-relational providers (InMemory, Cosmos): every query produced the same key because
@@ -82,5 +82,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Legacy 4-package architecture
 - `Package.nuspec` (replaced by `.csproj` metadata)
 
-[Unreleased]: https://github.com/vposd/CachedQueries/compare/v3.0.0...HEAD
+[Unreleased]: https://github.com/vposd/CachedQueries/compare/v3.1.0...HEAD
+[3.1.0]: https://github.com/vposd/CachedQueries/compare/v3.0.5...v3.1.0
 [3.0.0]: https://github.com/vposd/CachedQueries/releases/tag/v3.0.0
