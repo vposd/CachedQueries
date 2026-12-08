@@ -345,8 +345,8 @@ dotnet test Demo.Api.Tests       # Run integration tests
 
 ## Requirements
 
-- .NET 8.0 or 9.0
-- Entity Framework Core 8.0+
+- .NET 8.0, 9.0 or 10.0
+- Entity Framework Core 8.0, 9.0 or 10.0 (matching the target framework)
 
 ## Contributing
 
