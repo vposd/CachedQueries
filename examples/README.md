@@ -3,7 +3,7 @@
 A minimal API demonstrating every CachedQueries feature — and its main pitfalls — with PostgreSQL, Redis,
 multi-tenant isolation, transactions and a background service.
 
-Compatible with .NET 8 and .NET 9.
+Targets .NET 10. The CachedQueries packages themselves support .NET 8, 9 and 10.
 
 ## Quick Start
 

@@ -35,6 +35,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   `SynchronizationContext`.
 
 ### Added
+- .NET 10 / EF Core 10 support: packages now target `net8.0`, `net9.0` and `net10.0`. Building the repository
+  requires the .NET 10 SDK (pinned in `global.json`).
 - `CacheTags.ForEntity<T>()` — the tag under which queries depending on an entity type are tracked. Use it with
   `WithTags(...)` to keep automatic invalidation, or with `Cache.InvalidateByTagAsync(...)`.
 
