@@ -21,6 +21,7 @@ jobs:
     permissions:
       contents: write
       packages: write
+      id-token: write # OIDC token for nuget.org Trusted Publishing
     steps:
       - name: Checkout
         uses: actions/checkout@v6
@@ -71,17 +72,25 @@ jobs:
             -p:PackageVersion=${{ steps.version.outputs.VERSION }} \
             -o ./artifacts
 
+      # Trusted Publishing: exchanges the GitHub OIDC token for a short-lived (1h) nuget.org API key.
+      # Requires a policy on nuget.org (owner vposd, repo CachedQueries, workflow release.yml).
+      - name: NuGet login
+        uses: NuGet/login@v1
+        id: nuget-login
+        with:
+          user: vposd
+
       - name: Push to NuGet
         run: |
           dotnet nuget push ./artifacts/*.nupkg \
-            --api-key ${{ secrets.NUGET_API_KEY }} \
+            --api-key ${{ steps.nuget-login.outputs.NUGET_API_KEY }} \
             --source https://api.nuget.org/v3/index.json \
             --skip-duplicate
 
       - name: Push symbols to NuGet
         run: |
           dotnet nuget push ./artifacts/*.snupkg \
-            --api-key ${{ secrets.NUGET_API_KEY }} \
+            --api-key ${{ steps.nuget-login.outputs.NUGET_API_KEY }} \
             --source https://api.nuget.org/v3/index.json \
             --skip-duplicate
         continue-on-error: true
