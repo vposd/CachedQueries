@@ -21,7 +21,7 @@
             <PrivateAssets>all</PrivateAssets>
         </PackageReference>
         <PackageReference Include="NSubstitute" Version="5.1.0"/>
-        <PackageReference Include="FluentAssertions" Version="6.12.1"/>
+        <PackageReference Include="FluentAssertions" Version="8.11.0"/>
         <!-- EF Core 8/9 Sqlite pull SQLitePCLRaw <= 2.1.11 (GHSA-2m69-gcr7-jv3q) -->
         <PackageReference Include="SQLitePCLRaw.bundle_e_sqlite3" Version="2.1.13"/>
     </ItemGroup>
