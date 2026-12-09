@@ -15,7 +15,7 @@
 
     <!-- .NET 9 dependencies -->
     <ItemGroup Condition="'$(TargetFramework)' == 'net9.0'">
-        <PackageReference Include="Microsoft.Extensions.Caching.StackExchangeRedis" Version="[9.0.0,10.0.0)"/>
+        <PackageReference Include="Microsoft.Extensions.Caching.StackExchangeRedis" Version="[9.0.23, 10.0.0)"/>
     </ItemGroup>
 
     <!-- .NET 10 dependencies -->
